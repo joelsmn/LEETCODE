@@ -1,7 +1,7 @@
 class Solution {
     public void rotate(int[] nums, int k) {
 
-        if(k==0) return;
+        if(k==0 || k==nums.length) return;
 
         int [] copy = new int [nums.length];
 
