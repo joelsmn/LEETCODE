@@ -19,8 +19,8 @@ class Solution {
         }
 
         while(n>=0){
-            nums1[k]=nums2[n];
-            k--;n--;
+            nums1[k--]=nums2[n--];
+            
         }
     }
 }
